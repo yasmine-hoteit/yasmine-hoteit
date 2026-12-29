@@ -1,15 +1,17 @@
 # Yasmine Hoteit
 
-Computer and Communications Engineering student at USJ (Beirut).
+Computer and Communications Engineering student at USJ (Beirut), focused on AI.
 
 ## Interests
-AI and Machine Learning, web development, networking, cybersecurity.
+Artificial Intelligence, Machine Learning, Deep Learning and Natural Language Processing (NLP).
 
 ## Skills
-- **Languages:** Python, C++, JavaScript, SQL
-- **Web:** React, Next.js, Flask, PostgreSQL
-- **Networking:** TCP/IP, routing and switching, Cisco CLI, SSH
-- **Tools:** Git, Linux, VS Code
+- **AI & Data:** Python, scikit-learn, pandas, NLP
+- **Web:** JavaScript, React, Next.js, Flask, PostgreSQL
+- **Other:** C++, SQL, Git, Linux, Cisco networking
+
+## Featured project
+**Titanic Survival Prediction:** machine learning model built with Logistic Regression and Random Forest.
 
 ## Contact
 [LinkedIn](https://www.linkedin.com/in/yasmine-hoteit)
